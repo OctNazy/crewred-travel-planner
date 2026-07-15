@@ -13,11 +13,7 @@ class TravelProject(models.Model):
     
 
 class ProjectPlace(models.Model):
-    project = models.ForeignKey(
-        TravelProject,
-        on_delete=models.CASCADE,
-        related_name="places",
-    )
+    project = models.ForeignKey(TravelProject, on_delete=models.CASCADE, related_name="places",)
     external_id = models.PositiveIntegerField()
     title = models.CharField(max_length=300)
     notes = models.TextField(blank=True)
